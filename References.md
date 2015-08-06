@@ -17,8 +17,8 @@ http://blog.akhq.net/2014/11/bluetooth-le-device-name.html
 ### ECG Information
 [ECG Basics: Parts of the ECG](http://www.emergsource.com/?page_id=90)
 
-http://www.medicine-on-line.com/html/ecg/e0001en.htm
+[ECG - A Pictorial Primer](http://www.medicine-on-line.com/html/ecg/e0001en.htm)
 
-http://www.anaesthetist.com/icu/organs/heart/ecg/Findex.htm
+[ECG Scribbles](http://www.anaesthetist.com/icu/organs/heart/ecg/Findex.htm) - Basic primer in the interpretation of ECG (EKG)
 
-https://courses.kcumb.edu/physio/ecg%20primer/normecgcalcs.htm
+[ECG Primer: ECG Calculations](https://courses.kcumb.edu/physio/ecg%20primer/normecgcalcs.htm) - Kansas City University of Medicine & Biosciences, Department of Physiology
