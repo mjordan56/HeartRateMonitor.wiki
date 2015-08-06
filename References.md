@@ -15,7 +15,7 @@ http://blog.akhq.net/2014/11/polar-h7-bluetooth-le-heart-rate-sensor.html
 http://blog.akhq.net/2014/11/bluetooth-le-device-name.html
 
 ### ECG Information
-http://www.emergsource.com/?page_id=90
+[ECG Basics: Parts of the ECG](http://www.emergsource.com/?page_id=90)
 
 http://www.medicine-on-line.com/html/ecg/e0001en.htm
 
